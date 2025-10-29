@@ -1,0 +1,39 @@
+1
+00:00:00,200 --> 00:00:02,100
+Bienvenue chez EduSchola !
+
+2
+00:00:02,300 --> 00:00:09,700
+Nous sommes ravis de vous présenter notre plateforme d’apprentissage, conçue pour vous permettre d’acquérir de nouvelles compétences et d’élargir vos connaissances.
+
+3
+00:00:09,700 --> 00:00:14,100
+Pour enrichir votre expérience d’apprentissage, nous vous proposons une gamme de services :
+
+4
+00:00:14,100 --> 00:00:21,500
+1. Accompagnement scolaire : Vous bénéficierez d’un accompagnement personnalisé afin de répondre à vos besoins et maximiser votre réussite.
+
+5
+00:00:21,500 --> 00:00:27,500
+2. Conseils en orientation : Vous aurez accès à des conseils d’experts pour choisir le parcours qui correspond le mieux à vos aspirations.
+
+6
+00:00:27,500 --> 00:00:36,400
+3. Apprentissage des langues : Vous améliorerez vos compétences linguistiques grâce à des cours interactifs animés par des professeurs expérimentés.
+
+7
+00:00:36,400 --> 00:00:43,100
+Chez EduSchola, notre interface conviviale vous permet de planifier facilement vos cours avec nos éducateurs.
+
+8
+00:00:43,100 --> 00:00:47,600
+Êtes-vous prêt à entreprendre une expérience d’apprentissage unique avec nous ?
+
+9
+00:00:47,600 --> 00:00:50,700
+Rejoignez EduSchola dès aujourd’hui et découvrez votre réel potentiel.
+
+10
+00:00:50,700 --> 00:00:53,800
+Ensemble, avançons en toute confiance !

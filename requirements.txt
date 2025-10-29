@@ -1,0 +1,3 @@
+# Requirements for Video and Transcription Linker
+moviepy>=1.0.3
+Pillow>=8.0.0
